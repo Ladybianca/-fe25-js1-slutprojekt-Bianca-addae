@@ -1,0 +1,91 @@
+.root {
+    ----Light-blue-color : #00B9AE;
+    ---LightDark-blue-color: #037171;
+    ---Darkblue-color:#03312E;
+
+}
+
+body {
+    margin:0px;
+    padding-bottom: 45px;
+}
+
+ol { 
+    display:flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: #03312E;
+    color:white;
+    padding:10px;
+}
+
+.top10form {
+    color:white;
+    display:flex;
+    margin:0px;
+    background-color:#037171;
+    padding:10px;
+    
+}
+
+.top10form p {
+    margin-top:30px;
+    margin-left: 10px;
+}
+
+#movie {
+    text-align: center;
+    background-color: white;
+}
+
+
+#people {
+    text-align: center;
+    background-image:url(https://images.stockcake.com/public/8/f/d/8fd76cf2-8620-40ca-ad23-a581102d1e05_large/violet-crystal-metropolis-stockcake.jpg);
+    background-position:center;
+    height:200px;
+    font-size: larger;
+    color:white;
+}
+
+
+h2 {
+    background-color: #0000005d;
+}
+
+
+
+img{
+    width:200px;
+}
+   
+
+
+
+
+.result-card {
+    color:black;
+    background-color: whitesmoke;
+    display:inline-flex;
+    flex-direction: column;
+    margin:20px;
+    padding:10px;
+
+}
+
+
+
+
+
+footer {
+    position:fixed;
+    bottom:10px;
+    width: 98%;
+    background-color: #037171;
+    color:white;
+    
+}
+
+footer p {
+    text-align: center;
+}

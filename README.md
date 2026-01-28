@@ -1,1 +1,3 @@
-# -fe25-js1-slutprojekt-Bianca-addae
+Slutprojekt 
+* The Movie DataBase
+- En webbsida som man kan söka på kända filmer och personer
